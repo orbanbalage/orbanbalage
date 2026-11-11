@@ -15,7 +15,8 @@
 
 #### Certifications, Courses, Assessment Profiles:
 - [LinkedIn](https://www.linkedin.com/in/orbanbalage/details/certifications/)
-- [Microsoft Learn](https://learn.microsoft.com/en-us/users/orbanbalage/)
+- [Microsoft Learn](https://learn.microsoft.com/en-us/users/orbanbalage/transcript/76eku2zlq1wp68v?tab=credentials-tab)
+- [AWS](https://skillsprofile.skillbuilder.aws/user/orbanbalage/certification-badges)
 - [codecademy](https://www.codecademy.com/profiles/orbanbalage)
 - [Pluralsight](https://app.pluralsight.com/profile/balazs-orban)
 - [Exercism](https://exercism.org/profiles/orbanbalage)
