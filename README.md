@@ -1,5 +1,5 @@
 #### Projects:
-Faster replacements for two Windows admin tools, written in Rust on plain Win32. Loading happens in the background, so the window stays responsive.
+🦀 Rust + 🪟 Win32 = ⚡ faster Windows admin tools that stay responsive while they load.
 - 📜 **[event-viewer-rs](https://github.com/orbanbalage/event-viewer-rs):** a replacement for Event Viewer (`eventvwr.msc`)
 - ⏰ **[tasksched-rs](https://github.com/orbanbalage/tasksched-rs):** a front end for Task Scheduler (`taskschd.msc`)
 
